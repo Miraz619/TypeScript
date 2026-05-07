@@ -7,7 +7,7 @@ const getUser = (input:string | null)=>{
      }
 
      else{
-        console.log("all data");
+        console.log("all data");       
      }
 }
 
